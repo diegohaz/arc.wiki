@@ -90,5 +90,5 @@ Atomic Design should be a solution, **not another problem**. If you want to crea
 This is possible because all components are dynamically exported on [`src/components/index.js`](src/components/index.js) and imported in a way that Atomic Design structure doesn't matter:
 
 ```js
-import { Button, Hero, HomePage, PageTemplate } from 'components'
+import { Input, Label, Field, HomePage, PageTemplate } from 'components'
 ```
