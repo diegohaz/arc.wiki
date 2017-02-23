@@ -10,9 +10,10 @@
 ## Redux
 - [**Containers**](Containers)
 - [**Redux modules**](Redux-modules)
-  - [**Actions**](Actions)
-  - [**Reducers**](Reducers)
-  - [**Sagas**](Sagas)
-  - [**Selectors**](Selectors)
+- [**Actions**](Actions)
+- [**Reducers**](Reducers)
+- [**Sagas**](Sagas)
+- [**Selectors**](Selectors)
 
 ## Server Side Rendering
+- [**Fetching data**](Fetching-data)
