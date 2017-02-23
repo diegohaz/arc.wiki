@@ -87,7 +87,7 @@ Atomic Design should be a solution, **not another problem**. If you want to crea
 
 <p align="center"><img src="https://cloud.githubusercontent.com/assets/3068563/21237760/6b941f76-c2e7-11e6-92e3-bbb7c82b3622.gif"></p>
 
-This is possible because all components are dynamically exported on [`src/components/index.js`](src/components/index.js) and imported in a way that Atomic Design structure doesn't matter:
+This is possible because all components are dynamically exported on [`src/components/index.js`](https://github.com/diegohaz/arc/blob/master/src/components/index.js) and imported in a way that Atomic Design structure doesn't matter:
 
 ```js
 import { Input, Label, Field, HomePage, PageTemplate } from 'components'
