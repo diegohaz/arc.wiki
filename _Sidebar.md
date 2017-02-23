@@ -1,1 +1,2 @@
-- [**Components**](components)
+## Components
+- [**Atomic Design**](Atomic-Design)
