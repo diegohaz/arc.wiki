@@ -1,7 +1,5 @@
 This project leverages the [Atomic Design](http://bradfrost.com/blog/post/atomic-web-design/) methodology to create a scalable and easy to maintain component folder structure.
 
-This is not intended to explain the concept behind Atomic Design, but how we can apply that on React. For the methodology details, you can find more information on the [Atomic Design Blog Post](http://bradfrost.com/blog/post/atomic-web-design) or even by reading the [Atomic Design Book](http://bradfrost.com/blog/post/atomic-design-book).
-
 > In short, Atomic Design is a methodology proposed by [**@bradfrost**](https://github.com/bradfrost) by which you can better organize your UI components. It can be done by separating components in `atoms`, `molecules`, `organisms`, `pages` and `templates`. 
 
 However, these are not rules you must follow to the letter. Just take them as a basis for your project and adapt it for what better fits your use case (see [this discussion](https://github.com/diegohaz/arc/issues/50))
