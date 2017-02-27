@@ -7,6 +7,10 @@
 - [**Storybook**](Storybook)
 - [**Testing components**](Testing-components)
 
+## Services
+- [**API**](API)
+- [**Validation**](Validation)
+
 ## Redux
 - [**Containers**](Containers)
 - [**Redux modules**](Redux-modules)
