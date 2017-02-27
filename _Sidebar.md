@@ -7,23 +7,18 @@
 - [**Storybook**](Storybook)
 - [**Testing components**](Testing-components)
 
-## Services `redux`
-- [**API**](API)
-- [**Validation**](Validation)
-
-## Containers `redux`
-- [**General containers**](General-containers)
-- [**Form containers**](Form-containers)
-
-## Store `redux`
+## Redux
+- [**Containers**](Containers)
+- [**API service**](API-service)
 - [**Redux modules**](Redux-modules)
 - [**Actions**](Actions)
 - [**Reducers**](Reducers)
 - [**Sagas**](Sagas)
 - [**Selectors**](Selectors)
 
-## Server `redux-ssr`
+## Server Side Rendering
 - [**Fetching data**](Fetching-data)
+- [**Express service**](Express-service)
 
 ## Troubleshooting
 - [**Go to definition**](Go-to-definition)
