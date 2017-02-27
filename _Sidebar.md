@@ -17,3 +17,6 @@
 
 ## Server Side Rendering
 - [**Fetching data**](Fetching-data)
+
+## Troubleshooting
+- [**Go to definition**](Go-to-definition)
