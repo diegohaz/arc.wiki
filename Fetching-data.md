@@ -3,7 +3,7 @@
 
 **isomorphic-fetch** is responsible for calling your API methods on server and clint side when **redux-saga** is [Redux](https://github.com/reactjs/redux) middlwear which simplifies process of connecting API with **redux** store.
 
-In order to be able to fetch data on server side you need to add static method to your component's container with name matching **HTTP** method you want to manage (GET, POST, etc.) in lower case. 
+In order to be able to fetch data on server side you need to add static method to your component's container with the name matching **HTTP** method you want to manage (GET, POST, etc.) in lower case. 
 For example:
 ```javascript
 class SamplePageContainer extends Component {
