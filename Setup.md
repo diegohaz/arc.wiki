@@ -20,7 +20,7 @@ $ cd MyApp
 #### 2. Run `yarn install`
 
 This will install both run-time project dependencies listed
-in [package.json](../package.json) file.
+in [package.json](../blob/master/package.json) file.
 
 #### 3. Run `yarn dev`
 
