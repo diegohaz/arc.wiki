@@ -4,7 +4,7 @@ You can get started by using either Yeoman generator (recommended) or by cloning
 
 #### Using Yeoman
 
-Install [Yeoman](http://yeoman.io/) and [generator-arc](https://github.com/diegohaz/arc/tree/generator-arc) and run `yo arc`:
+Install [Yeoman](http://yeoman.io/) and [generator-arc](https://github.com/diegohaz/arc/tree/generator-arc). Then, run `yo arc`:
 ```sh
 $ npm install -g yo generator-arc
 $ yo arc
