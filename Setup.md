@@ -35,8 +35,7 @@ $ npm install
 ### 3. Run the app
 
 ```sh
-$ npm start # for master/redux
-$ npm run dev # for redux-ssr 
+$ npm run dev
 ```
 
 It will start the development server with [HMR](https://webpack.github.io/docs/hot-module-replacement) on top of it.
