@@ -20,6 +20,12 @@ $ mv src src-example # or just rm -rf src
 $ mv src-clean src
 ```
 
+You will probably want to remove ARc git history and start a brand new repository:
+```sh
+$ rm -rf .git
+$ git init
+```
+
 ### 2. Install dependencies
 
 ```sh
