@@ -5,7 +5,7 @@ For `redux-ssr`, you will need to deploy the entire project on a NodeJS environm
 Example on [Heroku](https://heroku.com/) using [Heroku CLI](https://devcenter.heroku.com/articles/heroku-command-line):
 
 ```sh
-# start a new local git repository
+# start a new local git repository if you haven't done yet
 git init
 
 # create a new heroku app
