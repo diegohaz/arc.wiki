@@ -1,38 +1,41 @@
-### Requirements
+### 1. Get the source code
 
-  * Mac OS X, Windows, or Linux
-  * [Yarn](https://yarnpkg.com/) package
-  * [Node.js](https://nodejs.org/) 6 or newer
+You can get started by using either Yeoman generator (recommended) or by cloning the repository.
 
-### Quick Start
+#### Using Yeoman
 
-#### 1. Get the latest version
-
-You can start by cloning one of the latest versions (see [Branches section](https://github.com/diegohaz/arc#branches)) of **ARc** (Atomic React) on your
-local machine by running:
-
-```shell
-$ git clone -o arc -b master --single-branch \
-      https://github.com/diegohaz/arc.git MyApp
-$ cd MyApp
+Install [Yeoman](http://yeoman.io/) and [generator-arc](https://github.com/diegohaz/arc/tree/generator-arc):
+```sh
+$ npm install -g yo generator-arc
+$ yo arc
 ```
 
-#### 2. Run `yarn`
+#### Cloning the repository
 
-This will install both run-time project dependencies listed
-in [package.json](../blob/master/package.json) file.
+Just clone one of the ARc [branches](https://github.com/diegohaz/arc#branches), remove or rename `src` and rename `src-clean` to `src`:
+```sh
+$ git clone -b master https://github.com/diegohaz/arc.git my-app
+$ cd my-app
+$ mv src src-example # or just rm -rf src
+$ mv src-clean src
+```
 
-#### 3. For `master`/`redux`: run `yarn start`
+### 2. Install dependencies
+
+```sh
+$ yarn # or npm install
+```
+
+### 3. Run the app
+
+```sh
+$ yarn start # for master/redux
+$ yarn dev # for redux-ssr 
+```
 
 It will start the development server with [HMR](https://webpack.github.io/docs/hot-module-replacement) on top of it.
 
-> [http://localhost:3000/](http://localhost:3000/) — Development server<br>
+> [http://localhost:3000](http://localhost:3000) — Development server<br>
+> [http://localhost:3001](http://localhost:3001) — Webpack assets server (for redux-ssr only)<br>
 
-#### 3. For `redux-ssr`: run `yarn dev`
-
-This command will build the app from the source files (`/src`). As soon as the initial build completes, it will start the Node.js server with [HMR](https://webpack.github.io/docs/hot-module-replacement) on top of it.
-
-> [http://localhost:3000/](http://localhost:3000/) — development server<br>
-> [http://localhost:3001/](http://localhost:3001/) — Webpack assets server<br>
-
-Now you can open your app in browser and start developing.
+Now you can open [http://localhost:3000](http://localhost:3000) in browser and start developing.
