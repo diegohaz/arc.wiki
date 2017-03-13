@@ -1,6 +1,7 @@
 ## Getting Started
 - [**Setup**](Setup)
 - [**Deploy**](Deploy)
+- [**Commands**](Commands)
 
 ## Components
 - [**Atomic Design**](Atomic-Design)
