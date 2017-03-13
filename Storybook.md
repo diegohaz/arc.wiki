@@ -30,7 +30,7 @@ storiesOf('MyNewAwesomeComponent', module)
   ))
 ```
 
-Just use `npm run storybook`.
+Then, just use `npm run storybook`.
 
 ## Removing react-storybook
 
