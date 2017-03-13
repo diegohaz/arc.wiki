@@ -1,7 +1,7 @@
 ARc uses [Jest](http://facebook.github.io/jest/) and [Enzyme](http://airbnb.io/enzyme/) for testing components.
 
 Each test file lives inside the component folder with a standard name (`index.test.js`). That's a basic and common test:
-```js
+```jsx
 import React from 'react'
 import { shallow } from 'enzyme'
 import Component from '.'
