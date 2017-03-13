@@ -1,4 +1,4 @@
-For `master` and `redux` branches, you just need to `npm run build` to transpile the code into the `dist` folder. Those are all static files, so you can deploy it anywhere.
+For `master` and `redux` branches, you just need to `npm run build` to transpile the code into the `dist` folder. Those are all static files, so you can deploy them anywhere.
 
 ---------------
 
