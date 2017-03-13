@@ -29,14 +29,14 @@ $ git init
 ### 2. Install dependencies
 
 ```sh
-$ yarn # or npm install
+$ npm install
 ```
 
 ### 3. Run the app
 
 ```sh
-$ yarn start # for master/redux
-$ yarn dev # for redux-ssr 
+$ npm start # for master/redux
+$ npm run dev # for redux-ssr 
 ```
 
 It will start the development server with [HMR](https://webpack.github.io/docs/hot-module-replacement) on top of it.
