@@ -4,7 +4,7 @@ This project leverages the [Atomic Design](http://bradfrost.com/blog/post/atomic
 
 However, these are not rules you must follow to the letter. Just take them as a basis for your project and adapt it for what better fits your use case (see [this discussion](https://github.com/diegohaz/arc/issues/50))
 
-## Atoms
+### Atoms
 
 An atom is a native html tag, a React Component that renders an html tag or any third party component:
 
@@ -20,7 +20,7 @@ const Label = props => <label {...props} />
 ```
 <sup>See [src/components/atoms/Label/index.js](https://github.com/diegohaz/arc/blob/master/src/components/atoms/Label/index.js)</sup>
 
-## Molecules
+### Molecules
 
 A molecule is a group of atoms:
 
@@ -35,7 +35,7 @@ const Field = ({ label, ...inputProps }) => (
 ```
 <sup>See [src/components/molecules/Field/index.js](https://github.com/diegohaz/arc/blob/master/src/components/molecules/Field/index.js)</sup>
 
-## Organisms
+### Organisms
 
 A organism is a group of atoms, molecules and/or other organisms:
 
@@ -50,7 +50,7 @@ const Form = (props) => (
 ```
 <sup>See [src/components/organisms/PostForm/index.js](https://github.com/diegohaz/arc/blob/redux/src/components/organisms/PostForm/index.js)</sup>
 
-## Pages
+### Pages
 
 A page is... well, a page, where you will put mostly (but not exclusively) organisms:
 
@@ -64,7 +64,7 @@ const HomePage = () => (
 ```
 <sup>See [src/components/pages/HomePage/index.js](https://github.com/diegohaz/arc/blob/master/src/components/pages/HomePage/index.js)</sup>
 
-## Templates
+### Templates
 
 A template is a layout to be used on pages, see [why templates are good practice](https://github.com/diegohaz/arc/issues/20#issuecomment-265934388):
 
@@ -79,7 +79,9 @@ const PageTemplate = ({ header, children }) => (
 ```
 <sup>See [src/components/templates/PageTemplate/index.js](https://github.com/diegohaz/arc/blob/master/src/components/templates/PageTemplate/index.js)</sup>
 
-## Do not worry
+---------------
+
+### Do not worry
 
 Atomic Design should be a solution, **not another problem**. If you want to create a component and don't know where to put it (`atoms`, `molecules`, `organisms` etc.), **do not worry, do not think too much, just put it anywhere**. After you realize what it is, just move the component folder to the right place. Everything else should work.
 
