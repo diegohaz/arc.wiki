@@ -1,7 +1,6 @@
 ## Getting Started
 - [**Setup**](Setup)
 - [**Deploy**](Deploy)
-- [**Workflow**](Workflow)
 
 ## Components
 - [**Atomic Design**](Atomic-Design)
