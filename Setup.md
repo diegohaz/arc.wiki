@@ -12,7 +12,7 @@ $ yo arc
 
 #### Cloning the repository
 
-Just clone one of the ARc [branches](https://github.com/diegohaz/arc#branches), remove or rename `src` and rename `src-clean` to `src`:
+Just clone one of the ARc [branches](https://github.com/diegohaz/arc#branches) and replace `src` by `src-clean`:
 ```sh
 $ git clone -b master https://github.com/diegohaz/arc.git my-app
 $ cd my-app
