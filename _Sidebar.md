@@ -22,4 +22,4 @@
 - [**Express service**](Express-service)
 
 ## Troubleshooting
-- [**Cannot read property 'displayName' of undefined**](Cannot-read-property-displayName-of-undefined)
+- [**Component undefined**](Component-undefined)
