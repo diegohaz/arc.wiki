@@ -1,1 +1,1 @@
-Special thanks to [@kybarg](https://github.com/kybarg) for helping to write this Wiki. Please, feel free to edit/create pages if you think it might be useful (also, see [#33](https://github.com/diegohaz/arc/issues/33))
+Special thanks to [@kybarg](https://github.com/kybarg) and [@protoEvangelion](https://github.com/protoEvangelion) for helping to write this Wiki. Please, feel free to edit/create pages if you think it might be useful (also, see [#33](https://github.com/diegohaz/arc/issues/33))
