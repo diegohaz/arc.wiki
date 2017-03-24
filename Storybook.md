@@ -37,5 +37,5 @@ Then, just use `npm run storybook`.
 If you don't want that, just run:
 ```sh
 rm -rf .storybook # remove .storybook folder
-npm u -S @kadira/storybook # remove storybook dependency
+npm un -S @kadira/storybook # remove storybook dependency
 ```
