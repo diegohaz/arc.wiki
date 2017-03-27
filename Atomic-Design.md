@@ -92,3 +92,5 @@ This is possible because all components are dynamically exported on [`src/compon
 ```js
 import { Input, Label, Field, HomePage, PageTemplate } from 'components'
 ```
+
+> Keep in mind that that approach comes with some drawbacks. Most developers will not fight it though. See [#131](https://github.com/diegohaz/arc/issues/131)
