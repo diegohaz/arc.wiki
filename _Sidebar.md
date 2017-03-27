@@ -21,5 +21,5 @@
 - [**Fetching data**](Fetching-data)
 - [**Express service**](Express-service)
 
-## Troubleshooting
-- [**Component undefined**](Component-undefined)
+## Miscellaneous
+- [**Webpack**](Webpack)
