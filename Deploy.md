@@ -1,10 +1,37 @@
 ### `master`/`redux`
 
-You just need to `npm run build` to transpile the code into the `dist` folder. Those are all static files, so you can deploy them anywhere.
+You just need to `npm run build`.
+
+It'll transpile the `src` code into the `dist` folder together with the files from the `public` folder. Those are all static files, so you can deploy them anywhere.
+
+```
+dist
+├── 405aaeeb621471c41441dbbf8bfebafb.svg
+├── app.f18f97c7aa4bf5ecf566.js
+├── icon.png
+├── index.html
+├── thumbnail.png
+└── vendor.781a0a9544de9fca1ce8.js
+```
+
 
 ### `redux-ssr`
 
-You will need to deploy the entire project on a NodeJS environment that triggers `npm start`.
+Running `npm run build` on the `redux-ssr` branch will transpile both client and server code into the `dist` folder. It'll look like this:
+
+```
+dist
+├── public
+│   ├── 405aaeeb621471c41441dbbf8bfebafb.svg
+│   ├── app.d23c8888dbea41aec884.js
+│   ├── icon.png
+│   ├── thumbnail.png
+│   └── vendor.27cc3fbd60bd8ea8d0f6.js
+├── assets.json
+└── server.js
+```
+
+Unlike `master` and `redux` branches, **you'll need to deploy the entire project**.
 
 Example on [Heroku](https://heroku.com/) using [Heroku CLI](https://devcenter.heroku.com/articles/heroku-command-line):
 
