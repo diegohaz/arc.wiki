@@ -32,7 +32,7 @@ storiesOf('MyNewAwesomeComponent', module)
 
 Then, just use `npm run storybook`.
 
-## Removing react-storybook
+### Removing react-storybook
 
 If you don't want that, just run:
 ```sh
