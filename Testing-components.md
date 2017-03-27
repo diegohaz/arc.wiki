@@ -11,3 +11,5 @@ it('renders children when passed in', () => {
   expect(wrapper.contains('test')).toBe(true)
 })
 ```
+
+All components except the one being tested are mocked in [`test/componentsMock.js`](https://github.com/diegohaz/arc/blob/1e94fd0f817f866bc99f31dd8cadb653064b5d12/test/componentsMock.js). That makes it easier to write real unit tests.
