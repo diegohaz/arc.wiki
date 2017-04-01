@@ -1,4 +1,4 @@
-Actions are plain objects dispatched by the application (usually from [`containers`](Containers)) to describe changes on the store. [`Reducers`](Reducers) and [`sagas`](Sagas) listen to it so they can perform state changes and side effects, respectively, within the store.
+Actions are plain objects dispatched by the application (usually from [`containers`](Containers)) that describe changes on the store. [`Reducers`](Reducers) and [`sagas`](Sagas) listen to it so they can perform state changes and side effects, respectively, within the store.
 
 A simple action looks like:
 ```js
