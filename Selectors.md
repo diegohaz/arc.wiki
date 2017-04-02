@@ -29,7 +29,7 @@ As you may have noticed, the selector above is defined outside of the resource m
 }
 ```
 
- Modules themselves don't know their property names (`resource`) on the root state because it's defined on `src/store/reducer.js`.
+ Modules themselves don't know their property names (`resource`, `status`) on the root state because it's defined on `src/store/reducer.js`.
 
 The solution is mapping all modules selectors inside [`src/store/selectors.js`](https://github.com/diegohaz/arc/blob/redux/src/store/selectors.js) passing the respective property names to them, while, inside modules, we can create selectors based only on the module's state structure:
 ```js
