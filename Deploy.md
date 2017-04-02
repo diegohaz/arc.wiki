@@ -17,7 +17,7 @@ dist
 
 ### `redux-ssr`
 
-Running `npm run build` on the `redux-ssr` or `fullstack` branch will transpile both client and server code into the `dist` folder. It'll look like this:
+Running `npm run build` on the `redux-ssr` or `redux-ssr-rest` branch will transpile both client and server code into the `dist` folder. It'll look like this:
 
 ```
 dist
