@@ -1,4 +1,4 @@
-Reducers are pure functions which are called sequentially when some action is `dispatch`ed. With them you can perform state changes based on the dispatched action.
+Reducers are pure functions which are called sequentially when some [`action`](Actions) is `dispatch`ed. With them you can perform state changes based on the dispatched action.
 
 A simple reducer will look like this:
 ```js
@@ -7,10 +7,28 @@ const reducer = (state, action) => {
     case 'RESOURCE_CREATE':
       return {
         ...state,
-        list: [ action.detail, ...state.list ],
+        list: [action.detail, ...state.list],
       }
     default:
       return state
   }
 }
+```
+
+### Unit testing reducers
+
+As well as actions, reducers are pure functions and therefore very easy to unit test:
+```js
+it('adds the new data to the initial state', () => {
+  expect(reducer({}, {
+    type: 'RESOURCE_CREATE',
+    data: {
+      title: 'Hi!',
+    },
+  })).toEqual({
+    list: [
+      { title: 'Hi!' }
+    ],
+  })
+})
 ```
