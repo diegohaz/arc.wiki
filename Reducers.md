@@ -19,16 +19,15 @@ const reducer = (state, action) => {
 
 As well as actions, reducers are pure functions and therefore very easy to unit test:
 ```js
-it('adds the new data to the initial state', () => {
-  expect(reducer({}, {
-    type: 'RESOURCE_CREATE',
-    data: {
-      title: 'Hi!',
-    },
-  })).toEqual({
-    list: [
-      { title: 'Hi!' }
-    ],
-  })
+test('RESOURCE_CREATE', () => {
+  const state = {}
+  const action = {
+    type: 'RESOURCE_CREATE', 
+    data: { title: 'Hi!' } 
+  }
+  const expectedState = {
+    list: [{ title: 'Hi!' }]
+  }
+  expect(reducer(state, action)).toEqual(expectedState)
 })
 ```
