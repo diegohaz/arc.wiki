@@ -9,8 +9,8 @@
 - [**Testing components**](Testing-components)
 
 ## Redux
-- [**Containers**](Containers)
 - [**API service**](API-service)
+- [**Containers**](Containers)
 - [**Redux modules**](Redux-modules)
 - [**Actions**](Actions)
 - [**Reducers**](Reducers)
