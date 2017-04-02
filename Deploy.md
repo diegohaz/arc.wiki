@@ -2,7 +2,7 @@
 
 You just need to `npm run build`.
 
-It'll transpile the `src` code into the `dist` folder together with the files from the `public` folder. Those are all static files, so you can deploy them anywhere.
+It'll transpile the `src` code into the `dist` folder together with the files from the `public` folder. Those are all static files, so you can deploy them on any web server.
 
 ```
 dist
