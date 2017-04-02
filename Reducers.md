@@ -7,7 +7,7 @@ const reducer = (state, action) => {
     case 'RESOURCE_CREATE':
       return {
         ...state,
-        list: [action.detail, ...state.list],
+        list: [action.data, ...state.list],
       }
     default:
       return state
