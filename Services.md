@@ -4,4 +4,4 @@ Examples of services:
 
 - [`api`](API-service) - module that handles API calls;
 - `validation` - validation helper for forms;
-- `express-ssr` - an express middleware that handles server side rendering.
+- [`express-ssr`](Express-SSR-service) - an express middleware that handles server side rendering.
