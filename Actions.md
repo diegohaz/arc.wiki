@@ -2,7 +2,13 @@ Actions are plain objects dispatched by the application (usually from [`containe
 
 A simple action looks like:
 ```js
-{ type: 'RESOURCE_UPDATE', id: 1, title: 'Hi!' }
+{
+  type: 'RESOURCE_UPDATE', 
+  needle: 1, 
+  data: {
+    title: 'Hi!',
+  },
+}
 ```
 
 ARc uses action types and action creators to create those action objects:
@@ -10,10 +16,10 @@ ARc uses action types and action creators to create those action objects:
 // src/store/resource/actions.js
 export const RESOURCE_UPDATE = 'RESOURCE_UPDATE'
 
-export const resourceUpdate = (id, body) => ({
+export const resourceUpdate = (needle, data) => ({
   type: RESOURCE_UPDATE,
-  id,
-  ...body,
+  needle,
+  data,
 })
 ```
 
@@ -36,4 +42,17 @@ That said, to make things simpler, but stay descriptive, ARc follows these namin
 This way, we can read it like *store dispatches an resource update request on resource 1 changing its title to Hi!*
 ```js
 store.dispatch(resourceUpdateRequest(1, { title: 'Hi!' }))
+```
+
+### Unit testing actions
+
+As pure functions, action creators are very easy to unit test:
+```js
+test('resourceUpdateRequest', () => {
+  expect(resourceUpdateRequest(1, { title: 'Hi!' })).toEqual({
+    type: 'RESOURCE_UPDATE_REQUEST',
+    needle: 1,
+    data: { title: 'Hi!' },
+  })
+})
 ```
