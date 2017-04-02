@@ -1,4 +1,4 @@
-You can think of a service as an internal `node_modules` folder. Instead of separating your folders in `utils`, `helpers`, `middlewares` etc., which makes you waste more time thinking where to put your internal module, we have just one place: `services`.
+You can think of a service as an internal `node_modules` folder. Instead of separating your modules into `utils`, `helpers`, `middlewares` etc., which makes you waste more time thinking where to put your internal module, we have just one place: `services`.
 
 Examples of services:
 
