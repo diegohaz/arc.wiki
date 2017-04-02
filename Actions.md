@@ -39,7 +39,7 @@ That said, to make things simpler, but stay descriptive, ARc follows these namin
  - Action types should be named as `MODULE_ACTION`. e.g. `RESOURCE_UPDATE`, `RESOURCE_UPDATE_REQUEST`;
  - Action creators should have the same name as their action type, but camelCased. e.g. `resourceUpdate`, `resourceUpdateRequest`.
 
-This way, we can read it like *store dispatches an resource update request on resource 1 changing its title to Hi!*
+This way, we can read it like *"store dispatches a resource update request on resource 1 changing its title to 'Hi'"!*
 ```js
 store.dispatch(resourceUpdateRequest(1, { title: 'Hi!' }))
 ```
