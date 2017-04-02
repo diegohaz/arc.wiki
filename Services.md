@@ -1,0 +1,7 @@
+You can think of a service as a internal `node_modules` folder. Instead of separating your folders in `utils`, `helpers`, `middlewares` etc., which makes you waste more time thinking where to put your internal module, we have just one place: `services`.
+
+Examples of services:
+
+- [`api`](API-service) - module that handles API calls;
+- `validation` - validation helper for forms;
+- `express-ssr` - an express middleware that handles server side rendering.
