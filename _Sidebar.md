@@ -19,7 +19,6 @@
 
 ## Server Side Rendering
 - [**Fetching data**](Fetching-data)
-- [**Express service**](Express-service)
 
 ## Miscellaneous
 - [**Webpack**](Webpack)
