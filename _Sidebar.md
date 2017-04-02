@@ -19,6 +19,7 @@
 - [**Selectors**](Selectors)
 
 ## Server Side Rendering
+- [**Express SSR service**](Express-SSR-service)
 - [**Fetching data**](Fetching-data)
 
 ## Miscellaneous
