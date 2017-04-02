@@ -15,7 +15,7 @@ const mapStateToProps = state => ({
 })
 ```
 
-As you may have noticed, the selector above is defined outside of the resource [redux module](Redux-modules). That's because the redux state tree is one single javascript plain object with all modules inside, like this:
+As you may have noticed, the selector above is defined outside of the resource module directory. That's because the redux state tree is one single javascript plain object with all modules inside, like this:
 ```js
 {
   resource: {
