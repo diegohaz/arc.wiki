@@ -52,3 +52,11 @@ const mapStateToProps = state => ({
   list: fromResource.getList(state),
 })
 ```
+
+### Unit testing selectors
+
+```js
+test('getList', () => {
+  expect(getList({ list: [1, 2, 3] })).toEqual([1, 2, 3])
+})
+```
