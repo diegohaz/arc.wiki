@@ -3,13 +3,13 @@
 - [**Deploy**](Deploy)
 - [**Workflow**](Workflow)
 
-## Components
+## `master`
 - [**Atomic Design**](Atomic-Design)
 - [**Styling**](Styling)
 - [**Storybook**](Storybook)
 - [**Testing components**](Testing-components)
 
-## Redux
+## `redux`
 - [**API service**](API-service)
 - [**Containers**](Containers)
 - [**Redux modules**](Redux-modules)
@@ -18,7 +18,7 @@
 - [**Sagas**](Sagas)
 - [**Selectors**](Selectors)
 
-## Server Side Rendering
+## `redux-ssr`
 - [**Express SSR service**](Express-SSR-service)
 - [**Fetching data**](Fetching-data)
 
