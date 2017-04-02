@@ -23,10 +23,10 @@ test('RESOURCE_CREATE', () => {
   const state = {}
   const action = {
     type: 'RESOURCE_CREATE', 
-    data: { title: 'Hi!' } 
+    data: { title: 'Hi!' },
   }
   const expectedState = {
-    list: [{ title: 'Hi!' }]
+    list: [{ title: 'Hi!' }],
   }
   expect(reducer(state, action)).toEqual(expectedState)
 })
