@@ -16,8 +16,6 @@ Just clone one of the ARc [branches](https://github.com/diegohaz/arc#branches) a
 ```sh
 $ git clone -b master https://github.com/diegohaz/arc.git my-app
 $ cd my-app
-$ mv src src-example # or just rm -rf src
-$ mv src-clean src
 ```
 
 You will probably want to remove ARc git history and start a brand new repository:
