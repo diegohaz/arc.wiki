@@ -1,6 +1,6 @@
 ### 1. Get the source code
 
-You can get started by using either Yeoman generator (recommended) or by cloning the repository.
+You can get started by using either Yeoman generator or by cloning the repository.
 
 #### Using Yeoman
 
