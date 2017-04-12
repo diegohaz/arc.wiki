@@ -70,3 +70,9 @@ $ PUBLIC_PATH=foo npm run build
 ```
 
 > If you are using `redux-ssr`, keep in mind that you will also need to set that environment variable on your server (`PUBLIC_PATH=foo npm start`).
+
+### Building the example app
+
+```sh
+$ npm run build:example
+```
