@@ -69,8 +69,6 @@ There're cases when you will want to build the app to run on non-root URL paths,
 $ PUBLIC_PATH=foo npm run build
 ```
 
-> If you are using `redux-ssr`, keep in mind that you will also need to set that environment variable on your server (`PUBLIC_PATH=foo npm start`).
-
 ### Building the example app
 
 ```sh
