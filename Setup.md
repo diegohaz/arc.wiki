@@ -42,9 +42,3 @@ It will start the development server with [HMR](https://webpack.github.io/docs/h
 > [http://localhost:3001](http://localhost:3001) — Webpack assets server (for redux-ssr only)<br>
 
 Now you can open [http://localhost:3000](http://localhost:3000) in browser and start developing.
-
-### Bonus: run the example app
-
-```sh
-$ npm run dev:example
-```
