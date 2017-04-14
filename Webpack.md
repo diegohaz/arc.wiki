@@ -1,0 +1,1 @@
+ARc uses [`webpack-blocks`](https://github.com/andywer/webpack-blocks) to provide a minimal and modular webpack config.
