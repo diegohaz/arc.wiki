@@ -2,6 +2,7 @@
 - [**Setup**](Setup)
 - [**Deploy**](Deploy)
 - [**Workflow**](Workflow)
+- [**Example app**](Example-app)
 
 ## `master`
 - [**Atomic Design**](Atomic-Design)
