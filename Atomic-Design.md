@@ -12,13 +12,13 @@ An atom is a native html tag, a React Component that renders an html tag or any 
 ```jsx
 const Input = props => <input {...props />
 ```
-<sup>See [src/components/atoms/Input/index.js](https://github.com/diegohaz/arc/blob/master/src/components/atoms/Input/index.js)</sup>
+<sup>See [src-example/components/atoms/Input/index.js](https://github.com/diegohaz/arc/blob/master/src-example/components/atoms/Input/index.js)</sup>
 
 <sub>**atoms/Label.js**</sub>
 ```jsx
 const Label = props => <label {...props} />
 ```
-<sup>See [src/components/atoms/Label/index.js](https://github.com/diegohaz/arc/blob/master/src/components/atoms/Label/index.js)</sup>
+<sup>See [src-example/components/atoms/Label/index.js](https://github.com/diegohaz/arc/blob/master/src-example/components/atoms/Label/index.js)</sup>
 
 ### Molecules
 
@@ -33,7 +33,7 @@ const Field = ({ label, ...inputProps }) => (
   <Label>
 )
 ```
-<sup>See [src/components/molecules/Field/index.js](https://github.com/diegohaz/arc/blob/master/src/components/molecules/Field/index.js)</sup>
+<sup>See [src-example/components/molecules/Field/index.js](https://github.com/diegohaz/arc/blob/master/src-example/components/molecules/Field/index.js)</sup>
 
 ### Organisms
 
@@ -48,7 +48,7 @@ const Form = (props) => (
   <form>
 )
 ```
-<sup>See [src/components/organisms/PostForm/index.js](https://github.com/diegohaz/arc/blob/redux/src/components/organisms/PostForm/index.js)</sup>
+<sup>See [src-example/components/organisms/PostForm/index.js](https://github.com/diegohaz/arc/blob/redux/src-example/components/organisms/PostForm/index.js)</sup>
 
 ### Pages
 
@@ -62,7 +62,7 @@ const HomePage = () => (
   </PageTemplate>
 )
 ```
-<sup>See [src/components/pages/HomePage/index.js](https://github.com/diegohaz/arc/blob/master/src/components/pages/HomePage/index.js)</sup>
+<sup>See [src-example/components/pages/HomePage/index.js](https://github.com/diegohaz/arc/blob/master/src-example/components/pages/HomePage/index.js)</sup>
 
 ### Templates
 
@@ -77,7 +77,7 @@ const PageTemplate = ({ header, children }) => (
   </main>
 )
 ```
-<sup>See [src/components/templates/PageTemplate/index.js](https://github.com/diegohaz/arc/blob/master/src/components/templates/PageTemplate/index.js)</sup>
+<sup>See [src-example/components/templates/PageTemplate/index.js](https://github.com/diegohaz/arc/blob/master/src-example/components/templates/PageTemplate/index.js)</sup>
 
 ---------------
 
@@ -87,7 +87,7 @@ Atomic Design should be a solution, **not another problem**. If you want to crea
 
 <p align="center"><img src="https://cloud.githubusercontent.com/assets/3068563/21237760/6b941f76-c2e7-11e6-92e3-bbb7c82b3622.gif"></p>
 
-This is possible because all components are dynamically exported on [`src/components/index.js`](https://github.com/diegohaz/arc/blob/master/src/components/index.js) and imported in a way that Atomic Design structure doesn't matter:
+This is possible because all components are dynamically exported on [`src-example/components/index.js`](https://github.com/diegohaz/arc/blob/master/src-example/components/index.js) and imported in a way that Atomic Design structure doesn't matter:
 
 ```js
 import { Input, Label, Field, HomePage, PageTemplate } from 'components'
