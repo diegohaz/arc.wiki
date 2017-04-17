@@ -18,6 +18,7 @@
 - [**Reducers**](Reducers)
 - [**Sagas**](Sagas)
 - [**Selectors**](Selectors)
+- [**Store integration test**](Store-integration-test)
 
 ## `redux-ssr`
 - [**Express SSR service**](Express-SSR-service)
