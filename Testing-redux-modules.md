@@ -7,7 +7,7 @@ expect(getList(getState())).toEqual([
   { title: 'foo' },
 ])
 ```
-<sup>See [`store/resource/test.js`](https://github.com/diegohaz/arc/blob/redux/src-example/store/resource/test.js)</sup>
+<sup>See [src-example/store/resource/test.js](https://github.com/diegohaz/arc/blob/redux/src-example/store/resource/test.js)</sup>
 
 As you've seen on other topics, unit testing redux things is very easy, but that's often too much work, repetition and sometimes it's impossible to do [TDD](https://en.wikipedia.org/wiki/Test-driven_development). In other words, it can be hard to write tests before writing actual code because tests are very coupled to their implementations.
 
