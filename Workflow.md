@@ -10,7 +10,7 @@ When introducing a new feature or even starting the project from scratch:
   
     Then, you can focus on what that feature will do with the app state ([`actions`](Actions)) and which part of the state it will need ([`selectors`](Selectors)).
 
-3. **Write [`redux module tests`](Testing-redux-modules) (optional)**
+3. **Write [`redux module tests`](Testing-redux-modules) (recommended)**
 
     After creating containers, you'll have a good sense of what [`actions`](Actions) and [`selectors`](Selectors) you'll need. You can write integration tests to make sure that you'll have proper state when dispatching an action.
 
