@@ -11,7 +11,7 @@ A simple action looks like:
 }
 ```
 
-ARc uses action types and action creators to create those action objects:
+ARc uses action type constants and action creator methods to create those action objects:
 ```js
 // src/store/resource/actions.js
 export const RESOURCE_UPDATE = 'RESOURCE_UPDATE'
@@ -30,6 +30,31 @@ import { resourceUpdate } from 'store/actions'
 
 store.dispatch(resourceUpdate(1, { title: 'Hi!' }))
 ```
+
+### Actions are APIs
+
+Actions are the way for [`containers`](Containers) to do things on the store. Ideally, when writing containers, the only things you will need to know is the action creator signature (`resourceUpdate(needle, data)`) and how to access the state through [`selectors`](Selectors) (`fromResource.getList(state)`). What happens in the middle ([`sagas`](Sagas), [`reducers`](Reducers), [`API calls`](API-service) etc.) doesn't matter.
+
+Consider the following action creator using the [Flux Standard Action](https://github.com/acdlite/flux-standard-action) pattern (FSA):
+```js
+// bad
+const resourceUpdate = payload => ({
+  type: RESOURCE_UPDATE,
+  payload,
+})
+```
+
+The problem with that is that when dispatching `resourceUpdate` from containers you don't know what you need to pass to `payload`. You will need to read sagas and/or reducers to figure out that. There's no problem in using FSA and `payload`, but it's a good practice to provide the API on the action creator signature:
+
+```js
+// good
+const resourceUpdate = ({ needle, data }) => ({
+  type: RESOURCE_UPDATE,
+  payload: { needle, data }
+})
+```
+
+As you could see in previous examples (and in the example app), ARc doesn't follow FSA by default. But there's no problem in doing that on your app. Just make sure to provide the API on your action creators as the above example.
 
 ### Naming conventions
 
