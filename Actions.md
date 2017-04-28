@@ -54,7 +54,7 @@ const resourceUpdate = ({ needle, data }) => ({
 })
 ```
 
-As you may have seen in previous examples (and in the [example app](https://github.com/diegohaz/arc/blob/redux/src-example/store/resource/actions.js)), ARc doesn't follow FSA by default. There's no problem in doing that on your app though. Just make sure to provide the API on your action creators as the example above.
+As you may have seen in previous examples (and in the [example app](https://github.com/diegohaz/arc/blob/redux/src-example/store/resource/actions.js)), ARc doesn't follow FSA by default. There's no problem in doing that on your app though. Just make sure to provide the API on your action creators like the example above.
 
 ### Naming conventions
 
