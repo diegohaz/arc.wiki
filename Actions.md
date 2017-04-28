@@ -44,7 +44,7 @@ const resourceUpdate = payload => ({
 })
 ```
 
-The problem with that is that when dispatching `resourceUpdate` from containers you don't know what you need to pass to `payload`. You will need to read sagas and/or reducers to figure out that. There's no problem in using FSA and `payload`, but it's a good practice to provide the API on the action creator signature:
+The problem with that is that when dispatching `resourceUpdate` from containers you don't know what you need to pass to `payload`. You will need to read sagas and/or reducers to figure it out. There's no problem on using FSA, but it's a good practice to provide the API on the action creator signature:
 
 ```js
 // good
@@ -54,7 +54,7 @@ const resourceUpdate = ({ needle, data }) => ({
 })
 ```
 
-As you could see in previous examples (and in the example app), ARc doesn't follow FSA by default. But there's no problem in doing that on your app. Just make sure to provide the API on your action creators as the above example.
+As you may have seen see in previous examples (and in the [example app](https://github.com/diegohaz/arc/blob/redux/src-example/store/resource/actions.js)), ARc doesn't follow FSA by default. There's no problem in doing that on your app though. Just make sure to provide the API on your action creators as the example above.
 
 ### Naming conventions
 
