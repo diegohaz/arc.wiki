@@ -4,14 +4,14 @@ For example:
 ```jsx
 import { fetchState } from 'react-router-server'
 
-class ResourceListPageContainer extends React.Component {
+class ResourceListContainer extends React.Component {
   componentWillMount() {
     const { done } = this.props
     this.props.readList(done)
   }
 
   render() {
-    return <ResourceListPage />
+    return <ResourceList />
   }
 }
 
