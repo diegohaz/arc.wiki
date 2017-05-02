@@ -3,5 +3,4 @@ You can think of a service as an internal `node_modules` folder. Instead of sepa
 Examples of services:
 
 - [`api`](API-service) - module that handles API calls;
-- `validation` - validation helper for forms;
-- [`express-ssr`](Express-SSR-service) - an express middleware that handles server side rendering.
+- `validation` - validation helper for forms.
