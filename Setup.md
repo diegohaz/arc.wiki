@@ -1,6 +1,6 @@
 ### 1. Get the source code
 
-You can get started by using either Yeoman generator or by cloning the repository.
+<!-- You can get started by using either Yeoman generator or by cloning the repository.
 
 #### Using Yeoman
 
@@ -11,7 +11,7 @@ $ yo arc
 ```
 
 #### Cloning the repository
-
+-->
 Just clone one of the ARc [branches](https://github.com/diegohaz/arc#branches):
 ```sh
 $ git clone -b master https://github.com/diegohaz/arc.git my-app
