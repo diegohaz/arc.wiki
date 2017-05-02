@@ -1,17 +1,25 @@
-In order to be able to fetch data on server side you need to add static method to your page container.
+In order to be able to fetch data on server side, ARc uses [`react-router-server`](https://github.com/gabrielbull/react-router-server). You need to decorate your container with `fetchState` and call `this.props.done`.
+
 For example:
 ```jsx
+import { fetchState } from 'react-router-server'
+
 class ResourceListPageContainer extends React.Component {
-  static fetchData({ req, res, routes, params, location, store }) {
-    return new Promise((resolve, reject) => {
-      store.dispatch(resourceListRequest({ _limit: 15 }, resolve, reject))
-    })
+  componentWillMount() {
+    const { done } = this.props
+    this.props.readList(done)
   }
 
   render() {
     return <ResourceListPage />
   }
 }
-```
 
-As you can see this method should return **Promise** as result.
+const mapDispatchToProps = dispatch => ({
+  readList: done => dispatch(resourceLisReadRequest({}, done, done))
+})
+
+const withDone = fetchState(null, actions => ({ done: actions.done }))
+
+export default withDone(connect(null, mapDispatchToProps)(ResourceListContainer))
+```
