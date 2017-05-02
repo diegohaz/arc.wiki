@@ -21,7 +21,6 @@
 - [**Testing redux modules**](Testing-redux-modules)
 
 ## `redux-ssr`
-- [**Express SSR service**](Express-SSR-service)
 - [**Fetching data**](Fetching-data)
 
 ## Miscellaneous
