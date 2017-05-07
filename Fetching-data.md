@@ -6,8 +6,7 @@ import { fetchState } from 'react-router-server'
 
 class ResourceListContainer extends React.Component {
   componentWillMount() {
-    const { done } = this.props
-    this.props.readList(done)
+    this.props.readList()
   }
 
   render() {
@@ -15,8 +14,8 @@ class ResourceListContainer extends React.Component {
   }
 }
 
-const mapDispatchToProps = dispatch => ({
-  readList: done => dispatch(resourceLisReadRequest({}, done, done))
+const mapDispatchToProps = (dispatch, { done }) => ({
+  readList: () => dispatch(resourceLisReadRequest({}, done, done))
 })
 
 const withDone = fetchState(null, actions => ({ done: actions.done }))
