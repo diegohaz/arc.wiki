@@ -3,23 +3,27 @@ Actions are plain objects dispatched by the application (usually from [`containe
 A simple action looks like:
 ```js
 {
-  type: 'RESOURCE_UPDATE', 
-  needle: 1, 
-  data: {
-    title: 'Hi!',
+  type: 'RESOURCE_UPDATE',
+  payload: {
+    needle: 1, 
+    data: {
+      title: 'Hi!',
+    },
   },
 }
 ```
 
-ARc uses action type constants and action creator methods to create those action objects:
+ARc uses action type constants and action creator methods to create those action objects following the [Flux Standard Action](https://github.com/acdlite/flux-standard-action) pattern (FSA):
 ```js
 // src/store/resource/actions.js
 export const RESOURCE_UPDATE = 'RESOURCE_UPDATE'
 
 export const resourceUpdate = (needle, data) => ({
   type: RESOURCE_UPDATE,
-  needle,
-  data,
+  payload: {
+    needle,
+    data,
+  },
 })
 ```
 
@@ -35,7 +39,7 @@ store.dispatch(resourceUpdate(1, { title: 'Hi!' }))
 
 Actions are the way for [`containers`](Containers) to do things on the store. Ideally, when writing containers, the only things you will need to know is the action creator signature (`resourceUpdate(needle, data)`) and how to access the state through [`selectors`](Selectors) (`fromResource.getList(state)`). What happens in the middle ([`sagas`](Sagas), [`reducers`](Reducers), [`API calls`](API-service) etc.) doesn't matter.
 
-Consider the following action creator using the [Flux Standard Action](https://github.com/acdlite/flux-standard-action) pattern (FSA):
+Consider the following action creator:
 ```js
 // bad
 const resourceUpdate = payload => ({
@@ -44,17 +48,18 @@ const resourceUpdate = payload => ({
 })
 ```
 
-The problem with that is that when dispatching `resourceUpdate` from containers you don't know what you need to pass to `payload`. You will need to read sagas and/or reducers to figure it out. There's no problem on using FSA, but it's a good practice to provide the API on the action creator signature:
+The problem with that is that when dispatching `resourceUpdate` from containers you don't know what you need to pass to `payload`. You will need to read sagas and/or reducers to figure it out. It's a good practice to provide the API on the action creator signature:
 
 ```js
 // good
-const resourceUpdate = ({ needle, data }) => ({
+const resourceUpdate = (needle, data) => ({
   type: RESOURCE_UPDATE,
-  payload: { needle, data }
+  payload: { 
+    needle, 
+    data, 
+  },
 })
 ```
-
-As you may have seen in previous examples (and in the [example app](https://github.com/diegohaz/arc/blob/redux/src-example/store/resource/actions.js)), ARc doesn't follow FSA by default. There's no problem in doing that on your app though. Just make sure to provide the API on your action creators like the example above.
 
 ### Naming conventions
 
@@ -76,8 +81,12 @@ As pure functions, action creators are very easy to unit test:
 test('resourceUpdateRequest', () => {
   expect(resourceUpdateRequest(1, { title: 'Hi!' })).toEqual({
     type: 'RESOURCE_UPDATE_REQUEST',
-    needle: 1,
-    data: { title: 'Hi!' },
+    payload: {
+      needle: 1,
+      data: { 
+        title: 'Hi!',
+      },
+    },
   })
 })
 ```
