@@ -39,8 +39,6 @@ src/store
 ├── status # handles loading/error status
 │   ├── reducer.js
 │   ├── reducer.test.js
-│   ├── sagas.js
-│   ├── sagas.test.js
 │   ├── selectors.js
 │   └── selectors.test.js
 ├── actions.js # exports all actions from all modules
@@ -50,3 +48,5 @@ src/store
 ├── sagas.js # exports the root saga using all modules
 └── selectors.js # exports all selectors from all modules
 ```
+
+Take a look at [`Example redux modules`](Example-redux-modules) to learn more about it.
