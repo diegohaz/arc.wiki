@@ -35,3 +35,16 @@ store
     console.log('Yay! Resource was created!', detail)
   })
 ```
+
+You can also provide the `done` callback function. In this case, the async middleware will not have effect:
+
+```js
+store.dispatch(resourceCreateRequest({
+  title: 'Hello, World!',
+}, (err, detail) => {
+  if (err) {
+    return console.error(err)
+  }
+  return console.log('Yay! Resource was created!', detail)
+}))
+```
