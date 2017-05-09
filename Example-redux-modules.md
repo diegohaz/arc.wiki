@@ -31,7 +31,7 @@ When dispatching `resourceCreateRequest`, some saga will take it and make the re
 // on some container
 store
   .dispatch(resourceCreateRequest({ title: 'Hello, World!' }))
-  .then((payload) => {
-    console.log('Yay! Resource was created!', payload)
+  .then((detail) => {
+    console.log('Yay! Resource was created!', detail)
   })
 ```
