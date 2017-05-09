@@ -19,6 +19,7 @@
 - [**Sagas**](Sagas)
 - [**Selectors**](Selectors)
 - [**Testing redux modules**](Testing-redux-modules)
+- [**Example redux modules**](Example-redux-modules)
 
 ## `redux-ssr`
 - [**Fetching data**](Fetching-data)
