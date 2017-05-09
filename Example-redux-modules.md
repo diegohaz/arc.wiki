@@ -39,6 +39,7 @@ store
 You can also provide the `done` callback function. In this case, the async middleware will not have effect:
 
 ```js
+// It will not return a promise since you are providing a callback
 store.dispatch(resourceCreateRequest({
   title: 'Hello, World!',
 }, (err, detail) => {
