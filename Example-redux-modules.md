@@ -84,4 +84,11 @@ export function* createResource(api, { data }, { async }) {
     yield put(actions.resourceCreateFailure(e, { data }, async.key))
   }
 }
+
+export function* watchResourceCreateRequest(api) {
+  while (true) {
+    const { payload, meta } = yield take(actions.RESOURCE_CREATE_REQUEST)
+    yield call(createResource, api, payload, meta)
+  }
+}
 ```
