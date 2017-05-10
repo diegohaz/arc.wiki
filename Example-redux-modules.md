@@ -62,7 +62,9 @@ store.dispatch(resourceCreateRequest('posts', {
 
 The above approaches work great for most cases. But, if you need to handle multiple simultaneous actions with the same type, the first one that resolves will fulfill all the other actions. That happens because it has only the `type` (e.g. **`RESOURCE_CREATE`**`_REQUEST`) to match with the response action (e.g. **`RESOURCE_CREATE`**`_SUCCESS`).
 
-To solve it, the `async` middleware also adds a `meta.async.key` property to the request action. If you need to use that, just grab it from the request action and pass to the response action:
+To solve it, the `async` middleware also adds a `meta.async.key` property to the request action. If you need to use that, just grab it from the request action and pass to the response action.
+
+Response action:
 ```diff
 - export const resourceCreateSuccess = detail => ({
 + export const resourceCreateSuccess = (detail, key) => ({
@@ -74,7 +76,7 @@ To solve it, the `async` middleware also adds a `meta.async.key` property to the
   })
 ```
 
-On saga:
+Saga:
 ```js
 export function* createResource(api, { data }, { async }) {
   try {
