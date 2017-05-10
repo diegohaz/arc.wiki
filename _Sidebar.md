@@ -9,6 +9,7 @@
 - [**Styling**](Styling)
 - [**Storybook**](Storybook)
 - [**Testing components**](Testing-components)
+- [**Example components**](Example-components)
 
 ## `redux`
 - [**API service**](API-service)
