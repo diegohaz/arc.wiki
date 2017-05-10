@@ -24,11 +24,11 @@ When dispatching `resourceCreateRequest`, resource saga will take it and make th
 
 ```js
 // on some container
-store
-  .dispatch(resourceCreateRequest({ title: 'Hello, World!' }))
-  .then((detail) => {
-    console.log('Yay! Resource was created!', detail)
-  })
+store.dispatch(resourceCreateRequest({ 
+  title: 'Hello, World!' 
+})).then((detail) => {
+  console.log('Yay! Resource was created!', detail)
+})
 ```
 
 #### Using callbacks instead of promises
@@ -79,15 +79,17 @@ On saga:
 export function* createResource(api, { data }, { async }) {
   try {
     const detail = yield call([api, api.post], '/resources', data)
-    yield put(actions.resourceCreateSuccess(detail, { data }, async.key))
+    yield put(actions.resourceCreateSuccess(detail, async.key))
   } catch (e) {
-    yield put(actions.resourceCreateFailure(e, { data }, async.key))
+    yield put(actions.resourceCreateFailure(e, async.key))
   }
 }
 
 export function* watchResourceCreateRequest(api) {
   while (true) {
+    // grab payload and meta properties from the action
     const { payload, meta } = yield take(actions.RESOURCE_CREATE_REQUEST)
+    // pass to the worker saga
     yield call(createResource, api, payload, meta)
   }
 }
