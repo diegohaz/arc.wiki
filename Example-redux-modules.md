@@ -21,7 +21,6 @@ export const resourceCreateSuccess = detail => ({
 ```
 
 When dispatching `resourceCreateRequest`, resource saga will take it and make the http request, dispatching `resourceCreateSuccess` when it's done. Since the request action had a `meta.async` property, the `async` middleware will handle it and return a promise from `dispatch`:
-
 ```js
 // on some container
 store.dispatch(resourceCreateRequest({ 
@@ -29,6 +28,12 @@ store.dispatch(resourceCreateRequest({
 })).then((detail) => {
   console.log('Yay! Resource was created!', detail)
 })
+
+// with async/await
+const detail = await store.dispatch({
+  title: 'Hello, World!',
+})
+console.log('Yay! Resource was created!', detail)
 ```
 
 #### Using callbacks instead of promises
