@@ -30,9 +30,9 @@ store.dispatch(resourceCreateRequest({
 })
 
 // with async/await
-const detail = await store.dispatch({
+const detail = await store.dispatch(resourceCreateRequest({
   title: 'Hello, World!',
-})
+}))
 console.log('Yay! Resource was created!', detail)
 ```
 
