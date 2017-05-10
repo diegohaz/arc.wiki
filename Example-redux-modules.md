@@ -2,32 +2,25 @@ There're a bunch of redux modules already on the example app. Here's an explanat
 
 ### [`async`](https://github.com/diegohaz/arc/tree/redux/src-example/store/async)
 
-`async` is responsible for handling "pseudo-asynchronous" action creators. It listens to action creators with `*_REQUEST` type dispatched with `meta.done` own property. Then, it returns a promise that will be fulfilled or rejected when the equivalent `*_SUCCESS` or `*_FAILURE` actions are dispatched.
+`async` is responsible for handling "pseudo-asynchronous" action creators. It listens to action creators with `*_REQUEST` type dispatched with `meta.async` property. Then, it returns a promise that will be fulfilled or rejected when the equivalent `*_SUCCESS` or `*_FAILURE` actions are dispatched.
 
 Consider the following action creators:
 ```js
-export const resourceCreateRequest = (entity, data, done) => ({
+export const resourceCreateRequest = data => ({
   type: 'RESOURCE_CREATE_REQUEST',
-  payload: {
-    data,
-  },
+  payload: { data },
   meta: {
-    entity,
-    done,
+    async: true,
   },
 })
 
-export const resourceCreateSuccess = (entity, detail, request) => ({
+export const resourceCreateSuccess = detail => ({
   type: 'RESOURCE_CREATE_SUCCESS',
   payload: detail,
-  meta: {
-    entity,
-    request,
-  },
 })
 ```
 
-When dispatching `resourceCreateRequest`, resource saga will take it and make the http request, dispatching `resourceCreateSuccess` when it's done. Since the request action had a `meta.done` property, the `async` middleware will handle it and return a promise from `dispatch`:
+When dispatching `resourceCreateRequest`, resource saga will take it and make the http request, dispatching `resourceCreateSuccess` when it's done. Since the request action had a `meta.async` property, the `async` middleware will handle it and return a promise from `dispatch`:
 
 ```js
 // on some container
@@ -38,10 +31,23 @@ store
   })
 ```
 
-You can also provide the `done` callback function. In this case, the async middleware will not have effect:
+### Using callbacks instead of promises
 
+You can also provide the `done` callback function. In this case, the async middleware will not have effect. Let's change our action creator a bit:
+```diff
+- export const resourceCreateRequest = data => ({
++ export const resourceCreateRequest = (data, done) => ({
+    type: 'RESOURCE_CREATE_REQUEST',
+    payload: { data },
+    meta: {
+-     async: true,
++     async: { done },
+    },
+  })
+```
+
+Now we can pass a callback to the action creator:
 ```js
-// It will not return a promise since you are providing a callback
 store.dispatch(resourceCreateRequest('posts', {
   title: 'Hello, World!',
 }, (err, detail) => {
