@@ -39,3 +39,23 @@ To be able to have an entity normalized, you need to do 3 things:
     +   list: fromEntities.getList(state, 'resource', fromResource.getList(state)),
       })
     ```
+
+### [`gtm`](https://github.com/diegohaz/arc/tree/redux/src-example/store/gtm)
+
+TODO
+
+### [`modal`](https://github.com/diegohaz/arc/tree/redux/src-example/store/modal)
+
+TODO
+
+### [`post`](https://github.com/diegohaz/arc/tree/redux/src-example/store/post)
+
+TODO
+
+### [`resource`](https://github.com/diegohaz/arc/tree/redux/src-example/store/resource)
+
+TODO
+
+### [`social`](https://github.com/diegohaz/arc/tree/redux/src-example/store/social)
+
+TODO
