@@ -6,7 +6,7 @@ The `entities` module handles normalization through the [normalizr](https://gith
 
 - intercepts [`actions`](Actions) dispatched with `meta.entities` property;
 - normalizes the action `payload` property based on the value of `meta.entities`;
-- dispatches a `ENTITIES_RECEIVE` action with normalized entities, which will be handled by the entities reducer.
+- dispatches an `ENTITIES_RECEIVE` action with normalized entities, which will be handled by the entities reducer.
 
 To be able to have an entity normalized, you need to do 3 things:
 
