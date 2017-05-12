@@ -12,14 +12,14 @@ To be able to have an entity normalized, you need to do 3 things:
 
 - add `meta.entities` to the success action:
 
-    ```js
-    const resourceCreateSuccess = detail => ({
-      type: RESOURCE_CREATE_SUCCESS,
-      payload: detail,
-      meta: {
-        entities: 'resource',
-      },
-    })
+    ```diff
+      const resourceCreateSuccess = detail => ({
+        type: RESOURCE_CREATE_SUCCESS,
+        payload: detail,
+    +   meta: {
+    +     entities: 'resource',
+    +   },
+      })
     ```
 
 - create `resource` schema on [`store/entities/schemas.js`](https://github.com/diegohaz/arc/blob/redux/src-example/store/entities/schemas.js)
