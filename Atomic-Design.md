@@ -37,7 +37,7 @@ const Field = ({ label, ...inputProps }) => (
 
 ### Organisms
 
-A organism is a group of atoms, molecules and/or other organisms:
+An organism is a group of atoms, molecules and/or other organisms:
 
 <sub>**organisms/Form.js**</sub>
 ```jsx
