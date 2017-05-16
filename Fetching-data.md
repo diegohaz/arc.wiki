@@ -2,7 +2,7 @@ In order to be able to fetch data on server side, ARc uses [`react-router-server
 
 For example:
 ```jsx
-import { fetchState } from 'react-router-server'
+import { withDone } from 'react-router-server'
 
 class ResourceListContainer extends React.Component {
   componentWillMount() {
@@ -15,10 +15,8 @@ class ResourceListContainer extends React.Component {
 }
 
 const mapDispatchToProps = (dispatch, { done }) => ({
-  readList: () => dispatch(resourceLisReadRequest({}, done, done))
+  readList: () => dispatch(resourceLisReadRequest({})).then(done, done)
 })
-
-const withDone = fetchState(null, actions => ({ done: actions.done }))
 
 export default withDone(connect(null, mapDispatchToProps)(ResourceListContainer))
 ```
