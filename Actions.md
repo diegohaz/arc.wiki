@@ -63,7 +63,7 @@ const resourceUpdate = (needle, data) => ({
 
 ### Async actions
 
-ARc uses [redux-saga-async-action](https://github.com/diegohaz/redux-saga-async-action) so we can get promises when dispatching "pseudo-asynchronous" actions handled by sagas. It's necessary for cases when we need to wait for an action to complete its side effects before doing something:
+ARc uses [redux-saga-thunk](https://github.com/diegohaz/redux-saga-thunk) so we can get promises when dispatching "pseudo-asynchronous" actions handled by sagas. It's necessary for cases when we need to wait for an action to complete its side effects before doing something:
 
 ```js
 store.dispatch(resourceUpdateRequest(1, { title: 'Hi!' })).then(...).catch(...)
@@ -71,7 +71,7 @@ store.dispatch(resourceUpdateRequest(1, { title: 'Hi!' })).then(...).catch(...)
 
 For instance, we are using this on the `PostForm` container (see the [code](https://github.com/diegohaz/arc/blob/3f88742bef52ed96b5ec743f7f7c2c6fb8482f31/src-example/containers/PostForm.js#L10)).
 
-See instructions on [redux-saga-async-action](https://github.com/diegohaz/redux-saga-async-action) to know how to do that.
+See instructions on [redux-saga-thunk](https://github.com/diegohaz/redux-saga-thunk) to know how to do that.
 
 ### Naming conventions
 
