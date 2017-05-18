@@ -34,7 +34,7 @@ It will not render as we expect:
 
 ![image](https://cloud.githubusercontent.com/assets/3068563/26010494/79299822-3723-11e7-97ed-8d008b75f04b.png)
 
-It happens because the SVG already have `fill` and `stroke` properties set to `#000000`. Let's remove them so we can control it from the `Icon` component:
+It happens because the SVG already has `fill` and `stroke` properties set to `#000000`. Let's remove them so we can control it from the `Icon` component:
 
 ```diff
   <svg xmlns="http://www.w3.org/2000/svg" version="1.0" x="0px" y="0px" width="24px" height="24px" viewBox="0 0 24 24">
