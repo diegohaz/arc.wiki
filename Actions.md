@@ -1,4 +1,4 @@
-Actions are plain objects dispatched by the application (usually from [`containers`](Containers)) that describe changes on the store. [`Reducers`](Reducers) and [`sagas`](Sagas) listen to it so they can perform state changes and side effects, respectively, within the store.
+Actions are plain objects dispatched by the application (usually from [`containers`](https://github.com/diegohaz/arc/wiki/Containers)) that describe changes on the store. [`Reducers`](https://github.com/diegohaz/arc/wiki/Reducers) and [`sagas`](https://github.com/diegohaz/arc/wiki/Sagas) listen to it so they can perform state changes and side effects, respectively, within the store.
 
 A simple action looks like:
 ```js
@@ -37,7 +37,7 @@ store.dispatch(resourceUpdate(1, { title: 'Hi!' }))
 
 ### Actions are APIs
 
-Actions are the way for [`containers`](Containers) to do things on the store. Ideally, when writing containers, the only things you will need to know is the action creator signature (`resourceUpdate(needle, data)`) and how to access the state through [`selectors`](Selectors) (`fromResource.getList(state)`). What happens in the middle ([`sagas`](Sagas), [`reducers`](Reducers), [`API calls`](API-service) etc.) doesn't matter.
+Actions are the way for [`containers`](https://github.com/diegohaz/arc/wiki/Containers) to do things on the store. Ideally, when writing containers, the only things you will need to know is the action creator signature (`resourceUpdate(needle, data)`) and how to access the state through [`selectors`](https://github.com/diegohaz/arc/wiki/Selectors) (`fromResource.getList(state)`). What happens in the middle ([`sagas`](https://github.com/diegohaz/arc/wiki/Sagas), [`reducers`](https://github.com/diegohaz/arc/wiki/Reducers), [`API calls`](https://github.com/diegohaz/arc/wiki/API-service) etc.) doesn't matter.
 
 Consider the following action creator:
 ```js

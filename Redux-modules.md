@@ -49,4 +49,4 @@ src/store
 └── selectors.js # exports all selectors from all modules
 ```
 
-Take a look at [`Example redux modules`](Example-redux-modules) to learn more about it.
+Take a look at [`Example redux modules`](https://github.com/diegohaz/arc/wiki/Example-redux-modules) to learn more about it.

@@ -2,5 +2,5 @@ You can think of a service as an internal `node_modules` folder. Instead of sepa
 
 Examples of services:
 
-- [`api`](API-service) - module that handles API calls;
+- [`api`](https://github.com/diegohaz/arc/wiki/API-service) - module that handles API calls;
 - `validation` - validation helper for forms.

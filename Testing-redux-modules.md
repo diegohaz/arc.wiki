@@ -13,5 +13,5 @@ As you've seen on other topics, unit testing redux things is very easy, but that
 
 In addition, many teams working on quickly evolving projects will prefer to not write unit tests because requirements and implementations change very fast.
 
-Writing integration tests for [redux modules](Redux-modules) is an alternative solution for that.
+Writing integration tests for [redux modules](https://github.com/diegohaz/arc/wiki/Redux-modules) is an alternative solution for that.
 

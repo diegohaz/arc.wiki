@@ -1,4 +1,4 @@
-The best way to understand the example components is through [`storybook`](Storybook):
+The best way to understand the example components is through [`storybook`](https://github.com/diegohaz/arc/wiki/Storybook):
 ```sh
 npm run storybook:example
 ```

@@ -2,18 +2,18 @@ ARc is structured in a way that makes it easier to work on different parts of th
 
 When introducing a new feature or even starting the project from scratch:
 
-1. **Create [`presentational components`](Atomic-Design)**
+1. **Create [`presentational components`](https://github.com/diegohaz/arc/wiki/Atomic-Design)**
 
-    You'll usually start by writing dumb components, just focusing on presentational logic. [`Storybook`](Storybook) can help you with that.
+    You'll usually start by writing dumb components, just focusing on presentational logic. [`Storybook`](https://github.com/diegohaz/arc/wiki/Storybook) can help you with that.
 
-2. **Create [`containers`](Containers)**
+2. **Create [`containers`](https://github.com/diegohaz/arc/wiki/Containers)**
   
-    Then, you can focus on what that feature will do with the app state ([`actions`](Actions)) and which part of the state it will need ([`selectors`](Selectors)).
+    Then, you can focus on what that feature will do with the app state ([`actions`](https://github.com/diegohaz/arc/wiki/Actions)) and which part of the state it will need ([`selectors`](https://github.com/diegohaz/arc/wiki/Selectors)).
 
-3. **Write [`redux module tests`](Testing-redux-modules)** (recommended)
+3. **Write [`redux module tests`](https://github.com/diegohaz/arc/wiki/Testing-redux-modules)** (recommended)
 
-    After creating containers, you'll have a good sense of what [`actions`](Actions) and [`selectors`](Selectors) you'll need. You can write integration tests to make sure that you'll have proper state when dispatching an action.
+    After creating containers, you'll have a good sense of what [`actions`](https://github.com/diegohaz/arc/wiki/Actions) and [`selectors`](https://github.com/diegohaz/arc/wiki/Selectors) you'll need. You can write integration tests to make sure that you'll have proper state when dispatching an action.
 
-4. **Create [`redux modules`](Redux-modules)**
+4. **Create [`redux modules`](https://github.com/diegohaz/arc/wiki/Redux-modules)**
 
-    The last step is to figure out how [`reducers`](Reducers) and/or [`sagas`](Sagas) will respond to dispatched actions so you can modify the app state and/or make side effects.
+    The last step is to figure out how [`reducers`](https://github.com/diegohaz/arc/wiki/Reducers) and/or [`sagas`](https://github.com/diegohaz/arc/wiki/Sagas) will respond to dispatched actions so you can modify the app state and/or make side effects.

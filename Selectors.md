@@ -1,4 +1,4 @@
-If [`actions`](Actions) are the entry points, selectors are the exit. After `dispatch`ing an action, the application can use selectors to get the resulting data from the store after [`reducers`](Reducers) and [`sagas`](Sagas) have done something with it.
+If [`actions`](https://github.com/diegohaz/arc/wiki/Actions) are the entry points, selectors are the exit. After `dispatch`ing an action, the application can use selectors to get the resulting data from the store after [`reducers`](https://github.com/diegohaz/arc/wiki/Reducers) and [`sagas`](https://github.com/diegohaz/arc/wiki/Sagas) have done something with it.
 
 Basically, you can use selectors to get some part of the current state. Here's a basic usage:
 

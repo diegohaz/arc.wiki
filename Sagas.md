@@ -43,7 +43,7 @@ export default function* () {
 
 ### Unit testing sagas
 
-Even though they perform side effects, sagas are written in a way that they can be considered as pure functions. And, such as [`actions`](Actions) and [`reducers`](Reducers), unit testing sagas is easy:
+Even though they perform side effects, sagas are written in a way that they can be considered as pure functions. And, such as [`actions`](https://github.com/diegohaz/arc/wiki/Actions) and [`reducers`](https://github.com/diegohaz/arc/wiki/Reducers), unit testing sagas is easy:
 ```js
 test('updateResource', () => {
   const data = { id: 1 }

@@ -1,4 +1,4 @@
-Reducers are pure functions which are called sequentially when some [`action`](Actions) is `dispatch`ed. With them you can perform state changes based on the dispatched action.
+Reducers are pure functions which are called sequentially when some [`action`](https://github.com/diegohaz/arc/wiki/Actions) is `dispatch`ed. With them you can perform state changes based on the dispatched action.
 
 A simple reducer will look like this:
 ```js
