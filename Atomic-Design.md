@@ -10,7 +10,7 @@ An atom is a native html tag, a React Component that renders an html tag or any 
 
 <sub>**atoms/Input.js**</sub>
 ```jsx
-const Input = props => <input {...props />
+const Input = props => <input {...props} />
 ```
 <sup>See [src-example/components/atoms/Input/index.js](https://github.com/diegohaz/arc/blob/master/src-example/components/atoms/Input/index.js)</sup>
 
