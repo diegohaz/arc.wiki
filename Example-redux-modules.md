@@ -13,11 +13,11 @@ To be able to have an entity normalized, you need to do 3 things:
 - add `meta.entities` to the success action:
 
     ```diff
-      const resourceCreateSuccess = detail => ({
+      const resourceCreateSuccess = (resource, detail) => ({
         type: RESOURCE_CREATE_SUCCESS,
         payload: detail,
     +   meta: {
-    +     entities: 'resource',
+    +     entities: resource,
     +   },
       })
     ```
@@ -35,8 +35,8 @@ To be able to have an entity normalized, you need to do 3 things:
     + import { fromResource, fromEntities } from 'store/selectors'
       ...
       const mapStateToProps = state => ({
-    -   list: fromResource.getList(state),
-    +   list: fromEntities.getList(state, 'resource', fromResource.getList(state)),
+    -   list: fromResource.getList(state, 'resource'),
+    +   list: fromEntities.getList(state, 'resource', fromResource.getList(state, 'resource')),
       })
     ```
 
