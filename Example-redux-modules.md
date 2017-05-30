@@ -71,7 +71,7 @@ The first parameter (called `resource`) is important as it will be used both to 
   },
   meta: {
     resource: 'posts',
-    thunk: `postsCreate`,
+    thunk: 'postsCreate',
   },
 }
 
