@@ -48,13 +48,36 @@ TODO
 
 TODO
 
-### [`post`](https://github.com/diegohaz/arc/tree/redux/src-example/store/post)
-
-TODO
-
 ### [`resource`](https://github.com/diegohaz/arc/tree/redux/src-example/store/resource)
 
-TODO
+The `resource` has generic CRUD operations within redux.
+
+Example action:
+```js
+store.dispatch(resourceCreateRequest('posts', { title: 'foo' }))
+                                      ^ resource endpoint
+```
+
+The first parameter (called `resource`) is important as it will be used both to call the API and to combine with other modules such as [`entities`](#entities):
+
+```js
+// The resulting action
+{
+  type: RESOURCE_CREATE_REQUEST,
+  payload: { 
+    data: {
+      title: 'foo',
+    },
+  },
+  meta: {
+    resource: 'posts',
+    thunk: `postsCreate`,
+  },
+}
+
+// The resulting API call (inside saga)
+const detail = yield call(api.post, '/posts', { title: 'foo' })
+```
 
 ### [`social`](https://github.com/diegohaz/arc/tree/redux/src-example/store/social)
 
