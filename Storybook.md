@@ -13,7 +13,7 @@ const HomePage = () => (
 ```
 Once you've finished the work, you need to remove that component from `HomePage`. But, as we all know, 2 weeks later you'll come back to change something, add a new state, fix some bugs etc. And, when that happens, you'll need to repeat that task, rendering every state of that component, to make sure the new and the old states are working.
 
-Fortunately, [react-storybook](https://github.com/storybooks/react-storybook) solves this problem by letting you to write every state of your component on a file and keep it there so you can always use it.
+Fortunately, [storybook](https://github.com/storybooks/storybook) solves this problem by letting you to write every state of your component on a file and keep it there so you can always use it.
 ```jsx
 storiesOf('MyNewAwesomeComponent', module)
   .add('default', () => (
@@ -32,10 +32,10 @@ storiesOf('MyNewAwesomeComponent', module)
 
 Then, just use `npm run storybook`.
 
-### Removing react-storybook
+### Removing storybook
 
 If you don't want that, just run:
 ```sh
 rm -rf .storybook # remove .storybook folder
-npm un -D @kadira/storybook # remove storybook dependency
+npm un -D @storybook/react # remove storybook dependency
 ```
