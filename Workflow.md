@@ -4,11 +4,13 @@ When introducing a new feature or even starting the project from scratch:
 
 1. **Create [`presentational components`](https://github.com/diegohaz/arc/wiki/Atomic-Design)**
 
-    You'll usually start by writing dumb components, just focusing on presentational logic. [`Storybook`](https://github.com/diegohaz/arc/wiki/Storybook) can help you with that. At this point, you can use [`generact`](https://github.com/diegohaz/generact) to generate new components and improve your productivity.
+    You'll usually start by writing dumb components, just focusing on presentational logic. [`Storybook`](https://github.com/diegohaz/arc/wiki/Storybook) can help you with that. At this point, you can use [`generact`](https://github.com/diegohaz/generact) to generate new components and improve your productivity:
+
+    ![image](https://cloud.githubusercontent.com/assets/3068563/26834556/0beafcb4-4aac-11e7-8918-ee6ca974ccc3.png)
 
 2. **Create [`containers`](https://github.com/diegohaz/arc/wiki/Containers)**
   
-    Then, you can focus on what that feature will do with the app state ([`actions`](https://github.com/diegohaz/arc/wiki/Actions)) and which part of the state it will need ([`selectors`](https://github.com/diegohaz/arc/wiki/Selectors)).
+    Then, you can focus on what that feature will do with the app state ([`actions`](https://github.com/diegohaz/arc/wiki/Actions)) and which part of the state it will need ([`selectors`](https://github.com/diegohaz/arc/wiki/Selectors)). [`generact`](https://github.com/diegohaz/generact) can also help you here.
 
 3. **Write [`redux module tests`](https://github.com/diegohaz/arc/wiki/Testing-redux-modules)** (recommended)
 
