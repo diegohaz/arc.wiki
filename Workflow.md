@@ -4,7 +4,7 @@ When introducing a new feature or even starting the project from scratch:
 
 1. **Create [`presentational components`](https://github.com/diegohaz/arc/wiki/Atomic-Design)**
 
-    You'll usually start by writing dumb components, just focusing on presentational logic. [`Storybook`](https://github.com/diegohaz/arc/wiki/Storybook) can help you with that.
+    You'll usually start by writing dumb components, just focusing on presentational logic. [`Storybook`](https://github.com/diegohaz/arc/wiki/Storybook) can help you with that. At this point, you can use [`generact`](https://github.com/diegohaz/generact) to generate new components and improve your productivity.
 
 2. **Create [`containers`](https://github.com/diegohaz/arc/wiki/Containers)**
   
