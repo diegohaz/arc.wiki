@@ -10,12 +10,15 @@ Example:
 **src/components/organisms/PostList**
 ```jsx
 // just presentational logic
-const PostList = ({ list, loading, ...props }) => (
-  <div {...props}>
-    {loading && <div>Loading</div>}
-    {list.map((post, i) => <Post key={i} {...post} />)}
-  </div>
-)
+const PostList = ({ list, loading, failed, ...props }) => {
+  return (
+    <Wrapper {...props}>
+      {!list.length && loading && <div>Loading</div>}
+      {failed && <div>Something went wrong while fetching posts. Please, try again later.</div>}
+      {list.map(post => <Post key={post.id} {...post} />)}
+    </Wrapper>
+  )
+}
 
 export default PostList
 ```
@@ -25,23 +28,36 @@ export default PostList
 import { PostList } from 'components'
 
 class PostListContainer extends Component {
-  componentDidMount () {
-    this.props.request()
+  static propTypes = {
+    list: PropTypes.arrayOf(PropTypes.object).isRequired,
+    limit: PropTypes.number,
+    loading: PropTypes.bool,
+    failed: PropTypes.bool,
+    readList: PropTypes.func.isRequired,
   }
 
-  render () {
-    const { list, loading } = this.props
-    return <PostList {...{ list, loading }} />
+  static defaultProps = {
+    limit: 20,
+  }
+
+  componentWillMount() {
+    this.props.readList()
+  }
+
+  render() {
+    const { list, loading, failed } = this.props
+    return <PostList {...{ list, loading, failed }} />
   }
 }
 
-const mapStateToProps = (state) => ({
-  list: fromPost.getList(state),
-  loading: fromStatus.isLoading(state, POST_LIST)
+const mapStateToProps = state => ({
+  list: fromEntities.getList(state, 'posts', fromResource.getList(state, 'posts')),
+  loading: isPending(state, 'postsListRead'),
+  failed: hasFailed(state, 'postsListRead'),
 })
 
 const mapDispatchToProps = (dispatch, { limit }) => ({
-  request: () => dispatch(postList.request(limit))
+  readList: () => dispatch(resourceListReadRequest('posts', { _limit: limit })),
 })
 
 export default connect(mapStateToProps, mapDispatchToProps)(PostListContainer)
