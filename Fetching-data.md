@@ -15,7 +15,7 @@ class ResourceListContainer extends React.Component {
 }
 
 const mapDispatchToProps = (dispatch, { done }) => ({
-  readList: () => dispatch(resourceLisReadRequest({})).then(done, done)
+  readList: () => dispatch(resourceListReadRequest({})).then(done, done)
 })
 
 export default withDone(connect(null, mapDispatchToProps)(ResourceListContainer))
